@@ -8571,777 +8571,840 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
       "kind": "IntegerLiteral",
       "offset": 111,
       "length": 9,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
       "kind": "IntegerLiteral",
       "offset": 128,
       "length": 6,
       "value": "2"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
       "kind": "IntegerLiteral",
       "offset": 241,
       "length": 14,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
       "kind": "IntegerLiteral",
       "offset": 263,
       "length": 7,
       "value": "2"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
       "kind": "IntegerLiteral",
       "offset": 278,
       "length": 8,
       "value": "3"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
       "kind": "IntegerLiteral",
       "offset": 294,
       "length": 14,
       "value": "4"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
       "kind": "IntegerLiteral",
       "offset": 316,
       "length": 10,
       "value": "5"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
       "kind": "BooleanLiteral",
       "offset": 1473,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
       "kind": "BooleanLiteral",
       "offset": 1507,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
       "kind": "BooleanLiteral",
       "offset": 3145,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
       "kind": "BooleanLiteral",
       "offset": 3178,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGBannerContent.swift",
       "kind": "BooleanLiteral",
       "offset": 3210,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGProduct.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGProduct.swift",
       "kind": "Dictionary",
       "offset": 486,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Networking\/URLSessionHTTPClient.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Networking\/URLSessionHTTPClient.swift",
       "kind": "Array",
       "offset": 168,
       "length": 52,
       "value": "[\"DELETE\", \"GET\", \"HEAD\", \"OPTIONS\", \"PUT\", \"TRACE\"]"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Networking\/URLSessionHTTPClient.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Networking\/URLSessionHTTPClient.swift",
       "kind": "Array",
       "offset": 268,
       "length": 25,
       "value": "[408, 500, 502, 503, 504]"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/OmniSegment.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/OmniSegment.swift",
       "kind": "BooleanLiteral",
       "offset": 1156,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/OmniSegment.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/OmniSegment.swift",
       "kind": "BooleanLiteral",
       "offset": 5407,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGEvent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGEvent.swift",
       "kind": "StringLiteral",
       "offset": 1594,
       "length": 28,
       "value": "\"CFBundleShortVersionString\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGEvent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGEvent.swift",
       "kind": "StringLiteral",
       "offset": 1638,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/OSGEvent.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/OSGEvent.swift",
       "kind": "Dictionary",
       "offset": 2032,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "StringLiteral",
       "offset": 512,
       "length": 28,
       "value": "\"popupCoordinator.queueLock\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "BooleanLiteral",
       "offset": 619,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "BooleanLiteral",
       "offset": 665,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "BooleanLiteral",
       "offset": 717,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "BooleanLiteral",
       "offset": 760,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "BooleanLiteral",
       "offset": 812,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "IntegerLiteral",
       "offset": 848,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "StringLiteral",
       "offset": 890,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "Array",
       "offset": 960,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "Array",
       "offset": 1176,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "Dictionary",
       "offset": 1249,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "Dictionary",
       "offset": 1319,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "IntegerLiteral",
       "offset": 1364,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "IntegerLiteral",
       "offset": 1407,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "IntegerLiteral",
       "offset": 1512,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "IntegerLiteral",
       "offset": 2012,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupCoordinator.swift",
       "kind": "BooleanLiteral",
       "offset": 6774,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/OSGLog.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/OSGLog.swift",
       "kind": "BooleanLiteral",
       "offset": 142,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/OSGLog.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/OSGLog.swift",
       "kind": "StringLiteral",
       "offset": 210,
       "length": 24,
       "value": "\"com.omnisegment.sentry\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/ClientData.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/ClientData.swift",
       "kind": "StringLiteral",
       "offset": 184,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/ClientData.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/ClientData.swift",
       "kind": "StringLiteral",
       "offset": 214,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/ClientData.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/ClientData.swift",
       "kind": "StringLiteral",
       "offset": 275,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/ClientData.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/ClientData.swift",
       "kind": "StringLiteral",
       "offset": 310,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/ClientData.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/ClientData.swift",
       "kind": "StringLiteral",
       "offset": 370,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/ClientData.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/ClientData.swift",
       "kind": "StringLiteral",
       "offset": 430,
       "length": 28,
       "value": "\"CFBundleShortVersionString\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/ClientData.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/ClientData.swift",
       "kind": "StringLiteral",
       "offset": 474,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/ClientData.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/ClientData.swift",
       "kind": "StringLiteral",
       "offset": 567,
       "length": 21,
       "value": "\"CFBundleDisplayName\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/ClientData.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/ClientData.swift",
       "kind": "StringLiteral",
       "offset": 682,
       "length": 14,
       "value": "\"CFBundleName\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/ClientData.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/ClientData.swift",
       "kind": "StringLiteral",
       "offset": 712,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/ClientData.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/ClientData.swift",
       "kind": "StringLiteral",
       "offset": 1115,
       "length": 14,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/ClientData.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/ClientData.swift",
       "kind": "StringLiteral",
       "offset": 1123,
       "length": 1,
       "value": "\"-IDFV\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/ClientData.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/ClientData.swift",
       "kind": "StringLiteral",
       "offset": 1148,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/EventManager.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/EventManager.swift",
       "kind": "StringLiteral",
       "offset": 306,
       "length": 7,
       "value": "\"event\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/EventManager.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/EventManager.swift",
       "kind": "IntegerLiteral",
       "offset": 392,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/EventManager.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/EventManager.swift",
       "kind": "StringLiteral",
       "offset": 423,
       "length": 12,
       "value": "\"db_version\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/EventManager.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/EventManager.swift",
       "kind": "StringLiteral",
       "offset": 493,
       "length": 31,
       "value": "\"com.OmniSegment.databaseQueue\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/EventManager.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/EventManager.swift",
       "kind": "StringLiteral",
       "offset": 569,
       "length": 13,
       "value": "\"OmniSegment\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupManager.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupManager.swift",
       "kind": "IntegerLiteral",
       "offset": 708,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/PopupManager.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/PopupManager.swift",
       "kind": "IntegerLiteral",
       "offset": 740,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
       "kind": "StringLiteral",
       "offset": 3334,
       "length": 47,
       "value": "\"https:\/\/sentry.io\/api\/4507304486436865\/store\/\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
       "kind": "Array",
       "offset": 3425,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
       "kind": "Array",
       "offset": 3464,
       "length": 9,
       "value": "[\"error\"]"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
       "kind": "IntegerLiteral",
       "offset": 3504,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
       "kind": "Array",
       "offset": 3549,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
       "kind": "BooleanLiteral",
       "offset": 3582,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
       "kind": "StringLiteral",
       "offset": 3716,
       "length": 31,
       "value": "\"com.omnisegment.sentry.config\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
       "kind": "IntegerLiteral",
       "offset": 4552,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
       "kind": "StringLiteral",
       "offset": 6413,
       "length": 29,
       "value": "\"com.omnisegment.breadcrumbs\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Controllers\/SentryClient.swift",
       "kind": "IntegerLiteral",
       "offset": 6810,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Api\/EventApi.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Api\/EventApi.swift",
       "kind": "StringLiteral",
       "offset": 355,
       "length": 9,
       "value": "\"SUCCESS\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Api\/EventApi.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Api\/EventApi.swift",
       "kind": "StringLiteral",
       "offset": 664,
       "length": 23,
       "value": "\"X-OmniSegment-Api-Key\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/DBStorage.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/DBStorage.swift",
       "kind": "StringLiteral",
       "offset": 236,
       "length": 15,
       "value": "\"db_storage_v2\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/DBStorage.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/DBStorage.swift",
       "kind": "IntegerLiteral",
       "offset": 330,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/DBStorage.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/DBStorage.swift",
       "kind": "StringLiteral",
       "offset": 389,
       "length": 32,
       "value": "\"com.omniSegment.dbStorageQueue\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/DBStorage.swift",
+      "kind": "BooleanLiteral",
+      "offset": 574,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
       "kind": "StringLiteral",
       "offset": 139,
       "length": 46,
       "value": "\"https:\/\/omnitag.omniscientai.com\/appPopup.js\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
       "kind": "StringLiteral",
       "offset": 215,
       "length": 47,
       "value": "\"https:\/\/omnitag.omniscientai.com\/appBanner.js\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
       "kind": "StringLiteral",
       "offset": 287,
       "length": 56,
       "value": "\"https:\/\/api.omnisegment.com\/api\/v1\/beacon\/track-event\/\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
       "kind": "StringLiteral",
       "offset": 372,
       "length": 77,
       "value": "\"https:\/\/analytics.omniscientai.com\/ai-recommendation\/get-ai-recommendation\/\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
       "kind": "StringLiteral",
       "offset": 461,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
       "kind": "StringLiteral",
       "offset": 479,
       "length": 36,
       "value": "\"https:\/\/analytics.omniscientai.com\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
+      "kind": "StringLiteral",
+      "offset": 693,
+      "length": 15,
+      "value": "\"OSGSDKVersion\""
+    },
+    {
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
+      "kind": "StringLiteral",
+      "offset": 781,
+      "length": 57,
+      "value": "\"OSGSDKVersion is missing from the framework Info.plist.\""
+    },
+    {
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
+      "kind": "StringLiteral",
+      "offset": 853,
+      "length": 7,
+      "value": "\"0.0.0\""
+    },
+    {
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
+      "kind": "StringLiteral",
+      "offset": 945,
+      "length": 3,
+      "value": "\"-\""
+    },
+    {
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
+      "kind": "StringLiteral",
+      "offset": 1266,
+      "length": 23,
+      "value": "\"bebit-ios-sdk-version\""
+    },
+    {
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
+      "kind": "StringLiteral",
+      "offset": 1327,
+      "length": 22,
+      "value": "\"bebit-rn-sdk-version\""
+    },
+    {
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
+      "kind": "StringLiteral",
+      "offset": 1388,
+      "length": 28,
+      "value": "\"BebitTechReactNativeAppSdk\""
+    },
+    {
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/GobalVariable.swift",
+      "kind": "StringLiteral",
+      "offset": 1459,
+      "length": 12,
+      "value": "\"sdkVersion\""
+    },
+    {
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 150,
       "length": 11,
       "value": "\"showPopup\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 188,
       "length": 12,
       "value": "\"closePopup\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 227,
       "length": 12,
       "value": "\"clickPopup\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 282,
       "length": 28,
       "value": "\"WebPopupDismissByUrlChange\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 338,
       "length": 13,
       "value": "\"resizePopup\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 377,
       "length": 11,
       "value": "\"loadPopup\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 415,
       "length": 22,
       "value": "\"sendOmniSegmentEvent\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 467,
       "length": 15,
       "value": "\"loadPopupSize\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 514,
       "length": 16,
       "value": "\"saveAppStorage\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 560,
       "length": 15,
       "value": "\"getAppStorage\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 608,
       "length": 18,
       "value": "\"appBannerMessage\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 687,
       "length": 6,
       "value": "\"init\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 728,
       "length": 8,
       "value": "\"setUid\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 779,
       "length": 16,
       "value": "\"setCurrentPage\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 833,
       "length": 11,
       "value": "\"sendEvent\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 883,
       "length": 12,
       "value": "\"closePopup\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 936,
       "length": 22,
       "value": "\"startSessionDuration\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 998,
       "length": 21,
       "value": "\"stopSessionDuration\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 1064,
       "length": 18,
       "value": "\"updateScreenSize\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 1129,
       "length": 20,
       "value": "\"calculatePopupSize\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 1192,
       "length": 16,
       "value": "\"saveAppStorage\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 1250,
       "length": 15,
       "value": "\"getAppStorage\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 1312,
       "length": 20,
       "value": "\"handleNotification\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 1381,
       "length": 22,
       "value": "\"onAppStorageReceived\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 1441,
       "length": 11,
       "value": "\"keepAlive\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 1501,
       "length": 22,
       "value": "\"requestBannerContent\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 1578,
       "length": 28,
       "value": "\"cancelBannerContentRequest\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 1651,
       "length": 6,
       "value": "\"init\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/Constant.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/Constant.swift",
       "kind": "StringLiteral",
       "offset": 1708,
       "length": 24,
       "value": "\"bannerContentDisplayed\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/PopupConfiguration.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/PopupConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 468,
       "length": 14,
       "value": "\"outsideColor\""
     },
     {
-      "filePath": "\/tmp\/claude-502\/-Users-ruofan--claude-spares-spare-LXXzY6\/f23f2573-dda7-4d7a-ac99-86dfb99fb599\/scratchpad\/ios-rel\/app-popup-ios-sdk\/Models\/PopupConfiguration.swift",
+      "filePath": "\/tmp\/claude\/osg-rel\/ios-src\/app-popup-ios-sdk\/Models\/PopupConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 497,
       "length": 13,

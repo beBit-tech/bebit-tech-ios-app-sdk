@@ -21,8 +21,8 @@ let package = Package(
 		),
 		.binaryTarget(
 			name: "OmniSegmentKit",
-			url: "https://github.com/beBit-tech/bebit-tech-ios-app-sdk/releases/download/1.1.1/OmniSegmentKit.xcframework.zip",
-			checksum: "a419b077cfe886c4694d56f5b1fd407e89892010455e0d6d4872414fce5b8ea8"
+			url: "https://github.com/beBit-tech/bebit-tech-ios-app-sdk/releases/download/1.1.2-beta.0/OmniSegmentKit.xcframework.zip",
+			checksum: "0b2b83e9167bace1ab79b187b0d74cca175d8741acd1148f07fc1d70adc54caf"
 		)
 	]
 )

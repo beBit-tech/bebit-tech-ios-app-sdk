@@ -21,9 +21,6 @@ on:
         type: string
         default: 'Updated to latest SDK version'
 
-env:
-  COCOAPODS_TRUNK_TOKEN: ${{ secrets.COCOAPODS_TRUNK_TOKEN }}
-
 jobs:
   update-and-publish:
     runs-on: macos-latest
@@ -158,7 +155,7 @@ jobs:
         ## Installation
         ### CocoaPods
         \`\`\`ruby
-        pod 'OmniSegmentKit', '${{ inputs.version }}'
+        pod 'OmniSegmentKit', :git => 'https://github.com/beBit-tech/bebit-tech-ios-app-sdk.git', :tag => '${{ inputs.version }}'
         \`\`\`
         
         ### Swift Package Manager
@@ -183,29 +180,6 @@ jobs:
         
         echo "✅ GitHub release created with XCFramework asset"
 
-    - name: Publish to CocoaPods
-      if: ${{ !cancelled() && steps.sdk-release.outcome == 'success' }}
-      env:
-        COCOAPODS_TRUNK_TOKEN: ${{ secrets.COCOAPODS_TRUNK_TOKEN }}
-      run: |
-        echo "Publishing OmniSegmentKit ${{ inputs.version }} to CocoaPods..."
-        
-        # Verify we have the trunk token
-        if [ -z "$COCOAPODS_TRUNK_TOKEN" ]; then
-          echo "❌ COCOAPODS_TRUNK_TOKEN not set"
-          echo "Please add your CocoaPods trunk token to repository secrets"
-          exit 1
-        fi
-        
-        # Setup trunk token
-        echo "machine trunk.cocoapods.org login [email] password $COCOAPODS_TRUNK_TOKEN" > ~/.netrc
-        chmod 600 ~/.netrc
-        
-        # Publish to CocoaPods
-        pod trunk push OmniSegmentKit.podspec --allow-warnings
-        
-        echo "✅ Successfully published to CocoaPods!"
-
     - name: Deployment Summary
       run: |
         echo "🎉 bebit-tech-ios-app-sdk Release ${{ inputs.version }} Complete!"
@@ -217,11 +191,10 @@ jobs:
         echo ""
         echo "🚀 Published to:"
         echo "   • GitHub Release: https://github.com/beBit-tech/bebit-tech-ios-app-sdk/releases/tag/${{ inputs.version }}"
-        echo "   • CocoaPods: https://cocoapods.org/pods/OmniSegmentKit"
         echo ""
         echo "📱 Next Steps:"
         echo "   • Local trigger-release.sh will request the test app update after the binary is ready"
         echo "   • For a web-triggered release, run: bash scripts/notify-test-app.sh ${{ inputs.version }}"
         echo ""
         echo "✅ Installation command for developers:"
-        echo "   pod 'OmniSegmentKit', '${{ inputs.version }}'"
+        echo "   pod 'OmniSegmentKit', :git => 'https://github.com/beBit-tech/bebit-tech-ios-app-sdk.git', :tag => '${{ inputs.version }}'"

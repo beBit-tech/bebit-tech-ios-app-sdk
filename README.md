@@ -9,7 +9,7 @@ From this repository's root, run:
 bash scripts/trigger-release.sh <version> <checksum> <xcframework_url> [release_notes]
 ```
 
-The local script starts the release workflow on `main`, waits up to 20 minutes for the exact version's published XCFramework asset, then runs the test app update workflow using your local GitHub CLI credentials. Keep the terminal and computer running until the notification is accepted. CocoaPods publication is separate; the test app uses SPM.
+The local script starts the release workflow on `main`, waits up to 20 minutes for the exact version's published XCFramework asset, then runs the test app update workflow using your local GitHub CLI credentials. Keep the terminal and computer running until the notification is accepted. The workflow does not publish to CocoaPods Trunk. CocoaPods Trunk stopped accepting new podspecs on 2026-12-02, and `OmniSegmentKit` on Trunk stays at 1.1.1. A CocoaPods app installs a newer version from the Git tag: `pod 'OmniSegmentKit', :git => 'https://github.com/beBit-tech/bebit-tech-ios-app-sdk.git', :tag => '<version>'`. The test app uses SPM.
 
 For an already-published release, a release made through GitHub's website, or an interrupted local session, run:
 

@@ -95,8 +95,7 @@ echo "   1. 下載並更新 XCFramework"
 echo "   2. 更新 OmniSegmentKit.podspec 版本"
 echo "   3. 更新 Package.swift 配置"
 echo "   4. 建立 Git tag 和 GitHub release"
-echo "   5. 發布到 CocoaPods"
-echo "   6. 觸發 test-ios-app 更新"
+echo "   5. 觸發 test-ios-app 更新"
 echo ""
 read -p "確定要繼續嗎? (y/N): " -n 1 -r
 echo
